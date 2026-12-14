@@ -1,0 +1,14 @@
+# Notebook'lar Kaggle'ın varsayılan ortamında ek kurulum gerektirmez.
+# Yerelde çalıştırmak için (test edilen sürümler parantez içinde):
+numpy>=1.21        # (2.5.3)
+pandas>=1.3        # (3.0.5)
+scipy>=1.7         # (1.18.1)
+scikit-learn>=1.0  # (1.9.1)
+matplotlib>=3.4    # (3.11.2)
+joblib
+# Opsiyonel: kurulu değilse ilgili model otomatik atlanır
+xgboost            # (3.4.1)
+lightgbm           # (4.7.0)
+catboost           # (1.2.10)
+# Notebook'u komut satırından çalıştırmak için
+jupyter

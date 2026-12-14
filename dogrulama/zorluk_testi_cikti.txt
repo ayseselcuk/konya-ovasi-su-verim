@@ -1,0 +1,12 @@
+SINIFLANDIRMA (5-kat stratified CV, F1-macro)
+  Dummy (most_frequent)        0.2221 ± 0.0001
+  Lojistik Regresyon           0.6902 ± 0.0086
+  Random Forest                0.7055 ± 0.0039
+  HistGradientBoosting         0.7435 ± 0.0072
+  LightGBM                     0.7468 ± 0.0043
+
+REGRESYON (R²)
+  Dummy (mean)                 KFold: -0.0020 ± 0.0014 | GroupKFold(kuyu): -0.0041 ± 0.0048
+  Ridge                        KFold: 0.4037 ± 0.0281 | GroupKFold(kuyu): 0.3823 ± 0.0724
+  HistGradientBoosting         KFold: 0.8970 ± 0.0127 | GroupKFold(kuyu): 0.7665 ± 0.0385
+  LightGBM                     KFold: 0.8950 ± 0.0123 | GroupKFold(kuyu): 0.7708 ± 0.0382

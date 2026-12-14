@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+# notebook'ların yerelde ürettiği çıktı klasörleri ve modeller (örnek ZIP'ler results/ altında tutulur)
+notebooks/ciktilar_*/
+notebooks/*.zip
+notebooks/*.joblib
+catboost_info/

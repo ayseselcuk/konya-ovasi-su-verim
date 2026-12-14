@@ -1,0 +1,14 @@
+[OK] data/konya_verim_siniflandirma.csv: (8000, 25)
+verim_sinifi
+Orta      0.50
+Yüksek    0.25
+Düşük     0.25
+[OK] data/konya_kuyu_su_tahmin.csv: (6240, 19)
+count     6240.0
+mean      2901.3
+std       5100.5
+min          1.1
+25%         57.5
+50%        122.4
+75%       4375.5
+max      45389.2
